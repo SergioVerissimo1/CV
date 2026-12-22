@@ -3,8 +3,6 @@
 Perfil: IT, engenharia de software e dados  
 Candidatura de I&D Empresarial ao Portugal 2030
 
-> Modo de preenchimento: os campos são editáveis. Substituir todos os textos marcados [Exemplo fictício] por informação real, preencher os restantes e eliminar instruções ou secções não aplicáveis. Os exemplos não descrevem pessoas, empresas ou projetos reais.
-
 ## 1. Identificação profissional
 
 | Campo | Informação |
@@ -14,15 +12,12 @@ Candidatura de I&D Empresarial ao Portugal 2030
 | **Empresa / entidade** | Modustech - Engenharia de Sistemas de Automação |
 | **Especialização / anos de experiência** | Engenharia de software full stack (web, mobile e APIs REST) / desde fevereiro de 2019 (cerca de 8 anos) |
 | **Email profissional** | sergio.verissimo@modustech.pt |
-| **LinkedIn / portefólio (opcional)** | https://www.sergioverissimo.com/ |
 
 ## 2. Perfil profissional
 
-> Breve apresentação: formação, experiência, especialização, autonomia técnica e ligação ao desenvolvimento tecnológico.
-
 #### Resumo profissional
 
-Engenheiro de software full stack, licenciado em Engenharia Informática (ramo de Engenharia de Software) pelo Instituto Politécnico de Setúbal, com cerca de 8 anos de experiência profissional em desenvolvimento de software. Desde outubro de 2026 trabalha na Modustech - Engenharia de Sistemas de Automação, onde se dedica ao desenvolvimento e arquitetura de soluções informáticas, à análise de dados, à configuração de equipamentos e à consultoria de inteligência artificial. Entre 2019 e 2026, na Albatroz Digital, desenvolveu aplicações móveis (Flutter) publicadas na App Store e na Google Play, aplicações web (React, Next.js) e APIs REST (Node.js/Fastify, TypeScript, PHP) com PostgreSQL e MySQL, tendo também gerido e integrado estagiários. Trabalha com metodologias ágeis (Scrum, Kanban) e utiliza ferramentas de IA no desenvolvimento (Claude Code, Codex). Motivado para trabalhar com tecnologias modernas, aprender novas competências e resolver problemas complexos.
+Engenheiro de software full stack, licenciado em Engenharia Informática (ramo de Engenharia de Software) pelo Instituto Politécnico de Setúbal, com cerca de 8 anos de experiência profissional em desenvolvimento de software. Desde outubro de 2026 trabalha na Modustech - Engenharia de Sistemas de Automação, onde se dedica ao desenvolvimento e arquitetura de soluções informáticas, à análise de dados, à configuração de equipamentos e à implementação de metodologias com recurso a inteligência artificial. Entre 2019 e 2026, na Albatroz Digital, desenvolveu aplicações móveis (Flutter) publicadas na App Store e na Google Play, aplicações web (React, Next.js) e APIs REST (Node.js/Fastify, TypeScript, PHP) com PostgreSQL e MySQL, tendo também gerido e integrado estagiários. Trabalha com metodologias ágeis (Scrum, Kanban) e utiliza ferramentas de IA no desenvolvimento (Claude Code, Codex). Motivado para trabalhar com tecnologias modernas, aprender novas competências e resolver problemas complexos.
 
 ## 3. Formação académica
 
@@ -35,8 +30,6 @@ Engenheiro de software full stack, licenciado em Engenharia Informática (ramo d
 
 ## 5. Experiência profissional
 
-> Apresentar as experiências por ordem cronológica inversa. Preferir verbos de ação e clarificar o contributo individual, o nível de responsabilidade e os resultados observáveis.
-
 ### Experiência 1
 
 | Campo | Informação |
@@ -47,11 +40,14 @@ Engenheiro de software full stack, licenciado em Engenharia Informática (ramo d
 
 #### Principais responsabilidades e atividades
 
-Análise de dados.  
-Configuração de equipamentos.  
-Desenvolvimento e arquitetura de soluções informáticas.  
-Desenvolvimento de serviços de comunicação com equipamentos IoT.  
-Consultoria de inteligência artificial (IA).
+Análise e levantamento de requisitos funcionais e técnicos.  
+Definição da stack tecnológica, em função dos requisitos de cada solução.  
+Definição da arquitetura de software, incluindo aplicação web, API e base de dados.  
+Desenvolvimento de soluções informáticas e de serviços de comunicação com equipamentos IoT.  
+Aplicação de metodologias ágeis de desenvolvimento (Scrum e Kanban).  
+Estruturação da bateria de testes para validação das soluções: testes unitários, de integração, funcionais, de segurança e de usabilidade.  
+Implementação de metodologias com recurso a inteligência artificial (IA).  
+Análise de dados e configuração de equipamentos.
 
 #### Tecnologias e metodologias utilizadas
 
@@ -59,7 +55,7 @@ Claude Code, Fully Kiosk, React, JavaScript, TypeScript, Node.js, Fastify, Postg
 
 #### Resultados, entregáveis ou melhorias demonstráveis
 
-Projetos em curso.
+Projetos em curso, incluindo uma prova de conceito (ver Projeto 3).
 
 #### Autonomia e responsabilidades de coordenação
 
@@ -101,7 +97,7 @@ Gestão e integração (onboarding) de estagiários.
 
 | Campo | Informação |
 | --- | --- |
-| **Empresa, função e período** | AENRS, Técnico de Manutenção de Computadores e Gestor de Rede, 05/2017 a 07/2017<br>Serroalto, Técnico de Manutenção de Computadores e Programador, 06/2016 a 08/2016 |
+| **Empresa, função e período** | AENRS, Técnico de Manutenção de Computadores e Gestor de Rede (estágio), 05/2017 a 07/2017<br>Serroalto, Técnico de Manutenção de Computadores e Programador (estágio), 06/2016 a 08/2016 |
 
 #### Atividades e responsabilidades
 
@@ -113,11 +109,7 @@ Serroalto: manutenção de hardware e software de sistemas informáticos, inclui
 AENRS: Windows, Microsoft Office, Active Disk Image, iTALC, TeamViewer, Windows Installer, SlimDrivers.  
 Serroalto: Microsoft Access, Microsoft Office, Windows, macOS, WampServer, Acronis, Check Disk, CrystalDisk. Resultado: criação de uma aplicação de gestão em Microsoft Access.
 
-> Duplicar o bloco de experiência para outras funções relevantes. Distinguir resultados pessoais dos resultados globais da equipa; não inventar indicadores.
-
 ## 6. Competências técnicas
-
-> Registar tecnologias, ferramentas e metodologias realmente utilizadas. Indicar o nível de domínio e os anos de prática, contextualizando a experiência em projetos concretos. [Ex.] identifica um exemplo fictício a substituir.
 
 | Domínio | Tecnologias / ferramentas | Nível | Experiência e aplicação |
 | --- | --- | --- | --- |
@@ -127,7 +119,7 @@ Serroalto: Microsoft Access, Microsoft Office, Windows, macOS, WampServer, Acron
 | .NET e Angular | ASP.NET; Angular; SQL Server | Intermédio | Projeto final da licenciatura (rede social para viagens). |
 | Cloud e DevOps | Git; CI/CD; cPanel; Webmin | Avançado | Desde 2019; deploy e controlo de versões. CI/CD no projeto final da licenciatura e na Modustech. |
 | Segurança e qualidade | JWT (autenticação) | Avançado | Autenticação em APIs REST. |
-| IA e analítica | Claude Code; Codex | Avançado | Codex na Albatroz Digital; Claude Code, análise de dados e consultoria de IA na Modustech (desde 10/2026). |
+| IA e analítica | Claude Code; Codex | Avançado | Codex na Albatroz Digital; Claude Code, análise de dados e implementação de metodologias com recurso a IA na Modustech (desde 10/2026). |
 | Mobile | Flutter; App Store; Google Play | Avançado | Desde 2019; desenvolvimento, reestruturação e publicação de aplicações móveis. |
 | Metodologias | Scrum; Kanban | Avançado | Processos de desenvolvimento ágeis. |
 
@@ -152,8 +144,6 @@ Segurança: autenticação em APIs com JWT; cópias de segurança da base de dad
 | **Idioma e nível** | Português: nativo / bilingue<br>Inglês: avançado |
 
 ## 7. Portefólio de projetos relevantes
-
-> Privilegiar projetos com desafios tecnológicos, desenvolvimento de soluções, experimentação ou integração de sistemas. Indicar claramente o papel individual.
 
 ### Projeto 1
 
@@ -188,7 +178,7 @@ Testes manuais, testes de usabilidade e validação pelo cliente.
 
 Resultado da equipa: solução em produção e em utilização.
 
-### Projeto 2 e seguintes
+### Projeto 2
 
 #### Designação, entidade, setor, período e função
 
@@ -208,11 +198,27 @@ Tecnologias: Node.js com Express (API), JavaScript com AJAX (aplicação web) e 
 Validação: teste inicial dos equipamentos, fora da plataforma, com ligação dos mesmos e análise do pacote de dados JSON.  
 Resultados: desenvolvidas a API, a aplicação web e a base de dados, e adquiridos os equipamentos IoT. A integração prevista da plataforma com trackers Sigfox e os testes no terreno não chegaram a ser realizados: o projeto foi descontinuado por falta de um cliente real onde testar o sistema.
 
-> Duplicar a estrutura do Projeto 1 para projetos adicionais. Os exemplos são fictícios e não constituem prova de experiência.
+### Projeto 3
+
+#### Designação, entidade, setor, período e função
+
+Prova de conceito de uma plataforma de recolha, monitorização e análise de dados industriais.  
+Modustech, 10/2026 a presente.  
+Função: Full Stack Software Engineer, responsável pelo desenvolvimento de software.
+
+#### Objetivo, desafios e trabalho realizado
+
+Objetivo: avaliar a viabilidade técnica da solução.  
+Desafios: receber leituras sem perdas nem repetições; manter as consultas rápidas com volumes crescentes de dados; isolar os dados de cada cliente.  
+Trabalho realizado: arquitetura com a receção separada da gravação das leituras, através de uma fila de mensagens; modelo de dados para séries temporais; desenvolvimento da API, da aplicação web e dos serviços de comunicação; análise assistida, que deteta desvios de consumo.
+
+#### Tecnologias, validação e resultados
+
+Tecnologias: TypeScript, Node.js com Fastify, React, PostgreSQL com TimescaleDB, RabbitMQ e Docker.  
+Validação: testes unitários, de integração, funcionais (ponta a ponta) e de segurança (isolamento e permissões), e revisão de usabilidade, com dados de exemplo.  
+Resultados: prova de conceito em curso.
 
 ## 8. Investigação, desenvolvimento e inovação
-
-> Descrever atividades verificáveis de investigação industrial ou desenvolvimento experimental quando existam. Não classificar automaticamente trabalhos de configuração ou manutenção corrente como I&D.
 
 #### Atividades de experimentação ou desenvolvimento tecnológico
 
@@ -220,8 +226,8 @@ Teste inicial dos equipamentos IoT adquiridos para a plataforma de gestão e con
 
 #### Incerteza técnica, alternativas avaliadas e metodologia
 
-Investigação de tecnologias de comunicação IoT para a plataforma de gestão e controlo de animais por localização, com seleção do Sigfox por critérios de cobertura, autonomia da bateria, custo e alcance (ver Projeto 2).  
-Incerteza técnica e metodologia: [Preencher]
+Investigação de tecnologias de comunicação IoT para a plataforma de gestão e controlo de animais por localização, com seleção do Sigfox (ver Projeto 2).  
+Incerteza técnica e metodologia: seleção da tecnologia de comunicação adequada à localização de animais em várias propriedades, através da análise de cobertura, bateria, custo e alcance, seguida de teste inicial dos equipamentos.
 
 #### Resultados de investigação e evidências
 
@@ -235,23 +241,22 @@ Gestão e integração (onboarding) de estagiários na Albatroz Digital.
 
 ## 10. Adequação à candidatura Portugal 2030
 
-> Secção prospetiva, a validar pelo responsável técnico. Não confundir competências e experiência adquiridas com trabalhos ainda por realizar.
-
 #### Papel previsto e contributo técnico
 
-[Preencher]
+No projeto a desenvolver, responsável pelo desenvolvimento de software de uma plataforma de recolha, monitorização e análise de dados de equipamentos industriais e de consumos. Contributo na arquitetura, nos serviços de comunicação com os equipamentos, na API, na base de dados e na aplicação web.  
+O projeto parte da prova de conceito descrita no Projeto 3.
 
 #### Atividades / pacotes de trabalho em que se prevê participar
 
-[Preencher]
+Arquitetura e modelo de dados para grandes volumes de leituras.  
+Receção e processamento de dados de PLC e sistemas SCADA.  
+Desenvolvimento da API e da aplicação web.  
+Análise assistida: deteção de desvios e valores fora do padrão, e alertas.  
+Testes, segurança e validação em piloto.
 
 #### Competências diferenciadoras para a execução do projeto
 
-[Preencher]
-
-#### Competências a reforçar / formação prevista (se necessário)
-
-[Preencher]
+Experiência no desenvolvimento de plataformas web e móveis, da API e base de dados à aplicação final, e de serviços de comunicação com equipamentos IoT.
 
 | Campo | Informação |
 | --- | --- |
